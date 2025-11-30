@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Janani Plumbing Works - Expert Plumbing in Coimbatore & Nilgiris</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&family=Open+Sans:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        /* --- Basic Reset and Variables --- */
+        :root {
+            --primary-color: #004d99;
+            /* Darker Blue for professionalism */
+            --secondary-color: #ff8c00;
+            /* Bold Orange for CTAs */
+            --accent-color: #ff6600;
+            /* Slightly darker orange for hover */
+            --whatsapp-color: #25d366;
+            /* WhatsApp Green */
+            --text-color: #333;
+            --light-bg: #f2f7fb;
+            /* Off-white/light blue tint */
+            --dark-text: #1a1a1a;
+            --white-text: #fff;
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            margin: 0;
+            padding: 0;
+            color: var(--text-color);
+            background-color: var(--light-bg);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+            font-family: 'Montserrat', sans-serif;
+            color: var(--dark-text);
+            font-weight: 700;
+            margin-top: 0;
+        }
+
+        h1 {
+            font-size: 3.2em;
+            font-weight: 900;
+        }
+
+        h2 {
+            font-size: 2.5em;
+            margin-bottom: 25px;
+        }
+
+        h3 {
+            font-size: 1.6em;
+            margin-bottom: 15px;
+        }
+
+        p {
+            font-size: 1.1em;
+            margin-bottom: 1em;
+        }
+
+        /* --- Header/Hero Section --- */
+        .hero {
+            background: linear-gradient(rgba(0, 77, 153, 0.8), rgba(0, 77, 153, 0.8)), url('https://source.unsplash.com/1600x900/?plumbing,tools') no-repeat center center/cover;
+            color: var(--white-text);
+            padding: 100px 20px;
+            text-align: center;
+            position: relative;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.4);
+            z-index: 1;
+        }
+
+        .hero .container {
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero h1 {
+            font-size: 4em;
+            margin-top: 0;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            line-height: 1.1;
+        }
+
+        .hero p {
+            font-size: 1.5em;
+            margin-bottom: 40px;
+            font-weight: 600;
+        }
+
+        /* Owner/Senior Plumber Info */
+        .owner-info {
+            font-size: 1.2em;
+            font-weight: 700;
+            color: var(--secondary-color);
+            /* Orange emphasis */
+            margin-bottom: 25px;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+        }
+
+        /* Call to Action Button - Orange */
+        .cta-button {
+            display: inline-block;
+            background-color: var(--secondary-color);
+            color: var(--white-text);
+            padding: 18px 40px;
+            text-decoration: none;
+            font-size: 1.3em;
+            font-weight: 700;
+            border-radius: 8px;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+            border: none;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+            letter-spacing: 0.5px;
+            margin: 10px;
+        }
+
+        .whatsapp-button {
+            background-color: var(--whatsapp-color);
+        }
+
+        .cta-button:hover {
+            background-color: var(--accent-color);
+            transform: translateY(-3px);
+        }
+
+        .whatsapp-button:hover {
+            background-color: #1DA851;
+        }
+
+        /* --- Sections and Content --- */
+        .container {
+            width: 85%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 50px 0;
+        }
+
+        section {
+            padding: 60px 0;
+            text-align: center;
+            position: relative;
+        }
+
+        section:nth-of-type(even) {
+            background-color: var(--light-bg);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .service-item {
+            background-color: var(--white-text);
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            padding: 30px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            border-top: 5px solid var(--secondary-color);
+        }
+
+        .service-item:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .service-item i {
+            font-size: 3.5em;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+        }
+
+        .service-item h3 {
+            color: var(--primary-color);
+            margin-top: 10px;
+        }
+
+        /* --- Why Choose Us --- */
+        #why-us ul {
+            list-style: none;
+            padding: 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+            text-align: left;
+        }
+
+        #why-us li {
+            background-color: var(--white-text);
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+            display: flex;
+            align-items: center;
+            font-size: 1.15em;
+            font-weight: 600;
+            color: var(--dark-text);
+            border-left: 6px solid var(--secondary-color);
+        }
+
+        #why-us li i {
+            color: var(--secondary-color);
+            font-size: 1.8em;
+            margin-right: 15px;
+        }
+
+        /* --- Testimonials --- */
+        .testimonials {
+            background: linear-gradient(rgba(0, 77, 153, 0.7), rgba(0, 77, 153, 0.7)), url('https://source.unsplash.com/1600x900/?satisfied+customer,plumber') no-repeat center center/cover;
+            color: var(--white-text);
+            position: relative;
+            padding: 80px 0;
+        }
+
+        .testimonials h2 {
+            color: var(--white-text);
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+            margin-bottom: 50px;
+        }
+
+        .testimonial-card {
+            background-color: rgba(255, 255, 255, 0.95);
+            color: var(--text-color);
+            padding: 30px;
+            margin: 25px auto;
+            max-width: 700px;
+            border-radius: 12px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+            text-align: center;
+            font-style: italic;
+            position: relative;
+            border-bottom: 5px solid var(--secondary-color);
+        }
+
+        .testimonial-card p {
+            font-size: 1.2em;
+            margin-bottom: 15px;
+        }
+
+        .testimonial-card small {
+            font-size: 1em;
+            font-weight: 600;
+            color: var(--primary-color);
+            display: block;
+            margin-top: 10px;
+        }
+
+        .testimonial-card i.fas.fa-quote-left,
+        .testimonial-card i.fas.fa-quote-right {
+            font-size: 2em;
+            color: var(--primary-color);
+            position: absolute;
+            opacity: 0.2;
+        }
+
+        .testimonial-card i.fas.fa-quote-left {
+            top: 15px;
+            left: 20px;
+        }
+
+        .testimonial-card i.fas.fa-quote-right {
+            bottom: 15px;
+            right: 20px;
+        }
+
+
+        /* --- Footer --- */
+        footer {
+            background-color: var(--primary-color);
+            color: var(--white-text);
+            text-align: center;
+            padding: 40px 0;
+            font-size: 1em;
+        }
+
+        footer h3 {
+            color: var(--white-text);
+            margin-bottom: 15px;
+        }
+
+        footer p {
+            margin: 5px 0;
+        }
+
+        footer a {
+            color: var(--secondary-color);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        /* --- Mobile Responsiveness --- */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5em;
+            }
+
+            .hero p {
+                font-size: 1.1em;
+            }
+
+            .cta-button {
+                font-size: 1.1em;
+                padding: 15px 30px;
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .service-item {
+                margin: 10px 0;
+            }
+
+            .owner-info {
+                font-size: 1em;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="hero">
+        <div class="container">
+            <h1>JANANI PLUMBING WORKS 🔧</h1>
+            <p class="owner-info">Led by: MADASAMY, Owner and Senior Plumber</p>
+            <p>Your Go-To Experts for Reliable & Rapid Plumbing Solutions</p>
+            <p><strong>Serving Coimbatore and The Nilgiris.</strong></p>
+
+            <a href="tel:9942425124" class="cta-button">
+                <i class="fas fa-phone-alt"></i> CALL US NOW: 9942425124
+            </a>
+            <a href="https://wa.me/919942425124" target="_blank" class="cta-button whatsapp-button">
+                <i class="fab fa-whatsapp"></i> MESSAGE US ON WHATSAPP
+            </a>
+        </div>
+    </header>
+
+    <section id="services">
+        <div class="container">
+            <h2><i class="fas fa-tools"></i> Our Comprehensive Plumbing Services</h2>
+
+            <div class="services-grid">
+                <div class="service-item">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <h3>Urgent Repairs</h3>
+                    <p>Fast response for critical leaks, burst pipes, and unexpected breakdowns during business hours.
+                    </p>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-water"></i>
+                    <h3>Water Heater Solutions</h3>
+                    <p>Expert installation, repair, and maintenance for all types of water heaters (tankless, electric,
+                        gas).</p>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-toilet"></i>
+                    <h3>Toilet & Faucet Repair/Install</h3>
+                    <p>Fixing leaks, clogs, and installing new, efficient toilets and stylish faucets for your home or
+                        business.</p>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-pipe"></i>
+                    <h3>Pipe Leak Detection & Repair</h3>
+                    <p>Utilizing advanced technology to accurately locate and repair hidden leaks, preventing further
+                        damage.</p>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-sink"></i>
+                    <h3>Kitchen & Bathroom Plumbing</h3>
+                    <p>Comprehensive services for remodels, new installations, and fixing issues in your busiest areas.
+                    </p>
+                </div>
+            </div>
+            <a href="#contact" class="cta-button" style="margin-top: 50px;"><i class="fas fa-calendar-alt"></i> Schedule
+                Your Service</a>
+        </div>
+    </section>
+
+    <hr
+        style="border: 0; height: 1px; background-image: linear-gradient(to right, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0)); margin: 50px auto;">
+
+    <section id="why-us">
+        <div class="container">
+            <h2><i class="fas fa-award"></i> Why Janani Plumbing Works is Your Best Choice</h2>
+            <ul>
+
+                <li><i class="fas fa-wallet"></i> Transparent, Upfront Pricing: No surprises. You'll know the cost
+                    before we start.</li>
+                <li><i class="fas fa-star"></i> Guaranteed Customer Satisfaction: We stand behind our work with a solid
+                    commitment.</li>
+                <li><i class="fas fa-clock"></i> Prompt & Reliable Service: We respect your time and arrive on schedule.
+                </li>
+                <li><i class="fas fa-map-marker-alt"></i> Local Experts: Deep understanding of plumbing needs specific
+                    to Coimbatore & Nilgiris.</li>
+
+            </ul>
+            <a href="https://wa.me/919942425124" target="_blank" class="cta-button whatsapp-button"
+                style="margin-top: 50px;">
+                <i class="fab fa-whatsapp"></i> Chat with Us Now
+            </a>
+        </div>
+    </section>
+
+    <hr
+        style="border: 0; height: 1px; background-image: linear-gradient(to right, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0)); margin: 50px auto;">
+
+
+    >
+    </div>
+    </div>
+    </section>
+
+    <hr
+        style="border: 0; height: 1px; background-image: linear-gradient(to right, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0)); margin: 50px auto;">
+
+
+    <footer id="contact">
+        <div class="container">
+            <h3>Contact Janani Plumbing Works Today</h3>
+            <p class="owner-info" style="color: var(--white-text); margin-bottom: 25px;">Owner and Senior Plumber:
+                MADASAMY</p>
+            <p><i class="fas fa-phone-alt"></i> Call Us: <a href="tel:9942425124">9942425124</a></p>
+            <p style="margin-top: 10px;"><i class="fab fa-whatsapp" style="color: var(--whatsapp-color);"></i>
+                WhatsApp Number: <a href="https://wa.me/919942425124" target="_blank">9942425124</a></p>
+            <p style="margin-top: 10px;"><i class="fas fa-envelope"></i> Email: <a
+                    href="mailto:jananiplumbingworks.services@gmail.com">jananiplumbingworks.services@gmail.com</a></p>
+            <p style="margin-top: 15px;"><i class="fas fa-map-marker-alt"></i> Serving Coimbatore and The Nilgiris.
+            </p>
+            <p>&copy; </p>
+            <a href="#" class="cta-button"
+                style="margin-top: 25px; background-color: var(--primary-color); border: 2px solid var(--secondary-color); font-size: 1em; padding: 12px 25px;"><i
+                    class="fas fa-arrow-up"></i> Back to Top</a>
+
+        </div>
+    </footer>
+
+</body>
+
+</html>
